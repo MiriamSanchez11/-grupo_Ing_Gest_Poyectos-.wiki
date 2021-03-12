@@ -8,6 +8,7 @@ Elena Pérez Barco @ElenaPerezBarco
 Lidia Velasco Quirce @LidiaVelasco
 Celia Valladolid Portal @CeliaValladolid
 Ines Hernández Serrano @ihs1003
+Rocio Alonso las Heras @rocialonsorh
 
 ** Nombre de los participantes y referencia al usuario de Github (ej @EstrellaMorales) **
 
