@@ -24,6 +24,8 @@ Utiliza alguna herramienta que te permita definir un gráfico con diseño concep
 
 1. Explica porqué nacen la gestión agil y la gestión predictiva
 
+Estos dos métodos nuevos son necesarios a partir de los 60 debido a que la informática y el software evolucionan, y sus aplicaciones con ellas. Estos dos métodos se adaptan mejor a la versatilidad que requieren los nuevos proyectos
+
 2. Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
 documentación exhaustiva" y "valoramos más la colaboración con el cliente que la negociación
 contractual" y "valoramos más la respuesta al cambio que el seguimiento de un plan" así como sus ventajas en el desarrollo de software y productos relacionados.
