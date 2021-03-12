@@ -21,14 +21,13 @@ No superar 300 palabras
 Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
 
 ## Preguntas de comprensión
-Añade 1 a 5 preguntas de texto abierto
+
 1.Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
 documentación exhaustiva" y "valoramos más la colaboración con el cliente que la negociación
 contractual" y "valoramos más la respuesta al cambio que el seguimiento de un plan" así como sus ventajas en el desarrollo de software y productos relacionados.
 
-2. Resume los objetivos comunes que persiguen los 12 principios del manifiesto ágil y sus aplicaciones
+2. Resume los objetivos comunes que persiguen los 12 principios del manifiesto ágil y sus aplicaciones 
 
-3. Explica porqu
+3. Explica porqué nacen 
 
-holaaaaa 
 ## Enlaces de interés de la página Agile Alliance
