@@ -22,7 +22,7 @@ Utiliza alguna herramienta que te permita definir un gráfico con diseño concep
 
 ## Preguntas de comprensión
 
-1.Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
+1. Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
 documentación exhaustiva" y "valoramos más la colaboración con el cliente que la negociación
 contractual" y "valoramos más la respuesta al cambio que el seguimiento de un plan" así como sus ventajas en el desarrollo de software y productos relacionados.
 
