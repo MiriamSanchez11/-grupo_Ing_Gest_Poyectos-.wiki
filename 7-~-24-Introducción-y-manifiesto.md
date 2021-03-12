@@ -22,12 +22,14 @@ Utiliza alguna herramienta que te permita definir un gráfico con diseño concep
 
 ## Preguntas de comprensión
 
-1. Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
+1. Explica porqué nacen la gestión agil y la gestión predictiva
+
+2. Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
 documentación exhaustiva" y "valoramos más la colaboración con el cliente que la negociación
 contractual" y "valoramos más la respuesta al cambio que el seguimiento de un plan" así como sus ventajas en el desarrollo de software y productos relacionados.
 
-2. Resume los objetivos comunes que persiguen los 12 principios del manifiesto ágil y sus aplicaciones 
+3. Resume los objetivos comunes que persiguen los 12 principios del manifiesto ágil y sus aplicaciones 
 
-3. Explica porqué nacen 
+
 
 ## Enlaces de interés de la página Agile Alliance
