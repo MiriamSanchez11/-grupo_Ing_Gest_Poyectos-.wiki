@@ -4,7 +4,7 @@
 No superar 300 palabras
 
 ## Glosario de términos
-* Agilidad: pg 22
+
 * Empresas del conocimientos:
 * Ingeniería de procesos: pg 9
 * Gestión predictiva / Ingeniería secuencial: pg 22
@@ -16,6 +16,7 @@ No superar 300 palabras
 * Desarrollo incremental continuo: pg 20
 * Desarrollo iterativo:
 * Ingeniería concurrente: pg 22
+* Agilidad: Capacidad de adaptarse de manera efectiva a un cambio.
 
 ## Diagrama conceptual
 Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
