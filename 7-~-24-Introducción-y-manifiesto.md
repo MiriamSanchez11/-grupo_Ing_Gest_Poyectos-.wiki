@@ -19,7 +19,7 @@ No superar 300 palabras
 * Agilidad: Capacidad de adaptarse de manera efectiva a un cambio. 
 
 ## Diagrama conceptual
-Utiliza alguna herramienta que te permita definir un gráfico con diseño conceptual draw.io, umlet, Sube la imagen al repositorio y enlazala en la wiki
+[Gráfico modelos](https://drive.google.com/file/d/1ehS2X-bz1cdmERtjJtRNGK3WrmKcgH9F/view?usp=sharing)
 
 ## Preguntas de comprensión
 
