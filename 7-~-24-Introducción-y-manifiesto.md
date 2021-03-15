@@ -7,7 +7,7 @@ No superar 300 palabras
 ## Glosario de términos
 
 * <u> Empresas del conocimientos</u> :
-* <u> Ingeniería de procesos</u> : pg 9
+* <u> Ingeniería de procesos</u> : Metodología científica que tiene por objeto el empleo de procesos de calidad para garantizar así el mejor resultado sin necesidad de disponer de gente brillante o con una formación muy cualificada.
 * <u> Gestión predictiva / Ingeniería secuencial</u> : pg 22
 * <u> Manifiesto ágil</u>:
 * <u> Métodos ágiles</u> : pg 11
