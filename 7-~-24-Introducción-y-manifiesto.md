@@ -15,9 +15,9 @@ completo. Asigna al rol de gestor del proyecto la responsabilidad de su resoluci
 
 * <u> Manifiesto ágil</u>: Manifiesto que recoge cuatro postulados o valores sobre los que se asientan los métodos ágiles y de los cuales derivan doce principios. Estos métodos surgieron para definir a aquellos que estaban surgiendo como alternativa a las metodologías formales, a las cuáles se las consideraba pesadas y demasiado rígidas debido a su carácter normativo y su gran dependencia de la planificación detallada previa al desarrollo.
 
-* <u> Métodos ágiles</u> : Métodos asentados en los cuatro postulados recogidos en el Manifiesto ágil pg 11
+* <u> Gestión ágil</u>:  Conjunto de metodologías para el desarrollo de proyectos que requieren una especial rapidez y flexibilidad en su proceso. Sus principales valores son la adaptación y la anticipación. 
 
-* <u> Gestión ágil</u>:
+* <u> Puntos de historia</u>: Unidad de trabajo que se emplea para la gestión ágil. Estos puntos hacen son el tamaño relativo de tareas que se suele usar y son institucionalizados por cada organización según sean sus circunstancias y su criterio. 
 
 * <u> Scrum</u>: Metodología de trabajo en la que se aplican de manera regular un conjunto de buenas prácticas. Se caracteriza por trabajar de forma colaborativa en equipos compartiendo el conocimiento abiertamente. Este modelo basa la calidad del resultado en el conocimiento y la creatividad. Además, permite agilizar la entrega al cliente solapando las diferentes fases del desarrollo en iteraciones cortas de tiempo, en vez de un modelo en cascada (unas tareas tras otras).
 
