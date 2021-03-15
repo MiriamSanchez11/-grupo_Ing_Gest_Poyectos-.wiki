@@ -13,9 +13,9 @@ No superar 300 palabras
 * <u> Gestión predictiva / Ingeniería secuencial</u> : La gestión predictiva o Ingeniería secuencial es un tipo de  gestión centrada en asegurar que los presupuestos y agendas se cumplan para poder garantizar resultados predecibles. En esta gestión se aplican prácticas de planificación tradicional y tiene un tipo de desarrollo 
 completo. Asigna al rol de gestor del proyecto la responsabilidad de su resolución y gestión.
 
-* <u> Manifiesto ágil</u>:
+* <u> Manifiesto ágil</u>: Manifiesto que recoge cuatro postulados o valores sobre los que se asientan los métodos ágiles y de los cualeder
 
-* <u> Métodos ágiles</u> : pg 11
+* <u> Métodos ágiles</u> : Métodos asentados en los cuatro postulados recogidos en el Manifiesto ágil pg 11
 
 * <u> Gestión ágil</u>:
 
