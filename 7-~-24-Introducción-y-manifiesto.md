@@ -6,11 +6,12 @@ No superar 300 palabras
 
 ## Glosario de términos
 
-* <u> Empresas del conocimientos</u> :
+* <u> Empresas del conocimientos</u> : Empresas que crean productos o servicios apoyándose más en el conocimiento que en los procesos y herramientas.
+
 * <u> Ingeniería de procesos</u>: Metodología científica que tiene por objeto el empleo de procesos de calidad para garantizar así el mejor resultado sin necesidad de disponer de gente brillante o con una formación muy cualificada.
 
 * <u> Gestión predictiva / Ingeniería secuencial</u> : La gestión predictiva o Ingeniería secuencial es un tipo de  gestión centrada en asegurar que los presupuestos y agendas se cumplan para poder garantizar resultados predecibles. En esta gestión se aplican prácticas de planificación tradicional y tiene un tipo de desarrollo 
-completo.
+completo. Asigna al rol de gestor del proyecto la responsabilidad de su resolución y gestión.
 
 * <u> Manifiesto ágil</u>:
 
