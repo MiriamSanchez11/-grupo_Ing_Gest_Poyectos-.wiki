@@ -8,14 +8,19 @@ No superar 300 palabras
 
 * <u> Empresas del conocimientos</u> :
 * <u> Ingeniería de procesos</u>: Metodología científica que tiene por objeto el empleo de procesos de calidad para garantizar así el mejor resultado sin necesidad de disponer de gente brillante o con una formación muy cualificada.
-*<u> Gestión predictiva / Ingeniería secuencial</u> : La gestión predictiva o Ingeniería secuencial es un tipo de  gestión centrada en asegurar que los presupuestos y agendas se cumplan para poder garantizar resultados predecibles. En esta gestión se aplican prácticas de planificación tradicional y tiene un tipo de desarrollo completo.
+
+*<u> Gestión predictiva / Ingeniería secuencial</u> : La gestión predictiva o Ingeniería secuencial es un tipo de  gestión centrada en asegurar que los presupuestos y agendas se cumplan para poder garantizar resultados predecibles. En esta gestión se aplican prácticas de planificación tradicional y tiene un tipo de desarrollo 
+completo.
+
 *<u> Manifiesto ágil</u>:
+
 * <u> Métodos ágiles</u> : pg 11
+
 *<u> Gestión ágil</u>:
 
-* <u> Scrum</u>: Metodología de trabajo en la que se aplican de manera regular un conjunto de buenas prácticas. Se caracteriza por trabajar de forma colaborativa en equipos compartiendo el conocimiento abiertamente. Este modelo basa la calidad del resultado en el conocimiento y la creatividad. Además, permite agilizar la entrega al cliente solapando las diferentes fases del desarrollo en iteraciones cortas de tiempo, en vez de un modelo en cascada (unas tareas tras otras).
+*<u> Scrum</u>: Metodología de trabajo en la que se aplican de manera regular un conjunto de buenas prácticas. Se caracteriza por trabajar de forma colaborativa en equipos compartiendo el conocimiento abiertamente. Este modelo basa la calidad del resultado en el conocimiento y la creatividad. Además, permite agilizar la entrega al cliente solapando las diferentes fases del desarrollo en iteraciones cortas de tiempo, en vez de un modelo en cascada (unas tareas tras otras).
 
-* <u> Gestión evolutiva</u>: Conjunto de técnicas que tienen como objetivo entregar el mínimo producto viable en el menor tiempo posible, y a partir de la primera entrega, ir manteniendo, mejorando y actualizando dicho producto continuamente. Utiliza la estrategia de solapar las diferentes fases de trabajo y desarrollo incremental. Puede llevarse a cabo mediante ingeniería concurrente (producción basada en procesos) o agilidad (producción basada en personas).
+*<u> Gestión evolutiva</u>: Conjunto de técnicas que tienen como objetivo entregar el mínimo producto viable en el menor tiempo posible, y a partir de la primera entrega, ir manteniendo, mejorando y actualizando dicho producto continuamente. Utiliza la estrategia de solapar las diferentes fases de trabajo y desarrollo incremental. Puede llevarse a cabo mediante ingeniería concurrente (producción basada en procesos) o agilidad (producción basada en personas).
 
 *<u> Desarrollo incremental </u>: Procedimiento que comienza con un diseño simple desde el principio, debido a que la descripción completa del producto no se encuentra disponible en el inicio. Durante el desarrollo, se completa, detalla y mejora de forma continua. Pudiendo gestionarlo mediante 2 tácticas diferentes; desarrollo incremental continuo y desarrollo iterativo. En el desarrollo incremental continuo, esperamos con cada entrega el feedback del cliente para decidir los siguientes pasos a seguir. Sin embargo, en el desarrollo iterativo, con cada entrega, tenemos acabada una parte del proyecto, pero éste no lo podemos considerar acabado hasta la entrega de la última pieza.
 
