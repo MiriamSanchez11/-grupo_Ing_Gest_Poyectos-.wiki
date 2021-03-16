@@ -19,3 +19,4 @@ No superar 300 palabras
 
 [Sprint Planning](https://www.agilealliance.org/glossary/sprint-planning/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'sprint*20planning))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
 
+[Organizational Agility: It’s Not a Sprint, It’s a Marathon](https://www.agilealliance.org/resources/sessions/organizational-agility-its-not-a-sprint-its-a-marathon/)
