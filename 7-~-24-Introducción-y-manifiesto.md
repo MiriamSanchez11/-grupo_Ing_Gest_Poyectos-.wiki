@@ -50,7 +50,7 @@ SCRUM es un modelo de desarrollo ágil, cuyas principales características son:
  - Se conforma de equipos autónomos y autogestionados, compartiendo conocimiento de forma abierta y aprendiendo juntos.
  - Sigue una estrategia de desarrollo incremental, en lugar de planificar el producto de forma completa.
  - La calidad del resultado se basa en el conocimiento tácito de las personas y su creatividad, en vez de basarse en la calidad de los procesos empleados.
- - Se trabaja solapando las diferentes fases del desarrollo, en lugar de realizarlas mediante un ciclo secuencial o "en cascada", una tras otra.
+ - Se trabaja solapando las diferentes fases del desarrollo, en lugar de cumplimentar las fases en un ciclo secuencial o "en cascada", una tras otra.
 
 5. Indica brevemente los tipos de desarrollo de proyectos, las distintas formas de trabajo y los modelos de conocimiento. 
   - DESARROLLO
