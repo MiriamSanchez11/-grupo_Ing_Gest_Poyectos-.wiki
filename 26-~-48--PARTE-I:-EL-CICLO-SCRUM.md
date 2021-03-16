@@ -15,3 +15,5 @@ No superar 300 palabras
 ## Enlaces de interés de la página Agile Alliance
 [Managing Technical Debt in Software Projects Using Scrum: An Action Research](https://www.agilealliance.org/resources/sessions/managing-technical-debt-in-software-projects-using-scrum-an-action-research/)
 
+[Scrum Master](https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
+
