@@ -48,7 +48,9 @@ La división del trabajo en sprints, que tienen una duración fija y constante (
 
 
 ## Enlaces de interés de la página Agile Alliance
-[Managing Technical Debt in Software Projects Using Scrum: An Action Research](https://www.agilealliance.org/resources/sessions/managing-technical-debt-in-software-projects-using-scrum-an-action-research/)
+[Scrum Framework: Scrum Roles, Artifacts, and Events](https://attractgroup.com/blog/scrum-framework-scrum-roles-artifacts-and-events/)
+[What is Scrum?: The roles, events, and artifacts explained](https://medium.com/serious-scrum/what-is-scrum-df653821cd1)
+En estos enlaces se explican las bases del ***ciclo scrum***: los roles, eventos y artefactos en los que se fundamenta. Además está acompañado por una serie de imágenes, esquemas y vídeos bastante ilustrativos.
 
 [Scrum Master](https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
 
