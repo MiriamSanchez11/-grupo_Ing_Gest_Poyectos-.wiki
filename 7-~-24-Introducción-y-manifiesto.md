@@ -69,4 +69,6 @@ SCRUM es un modelo de desarrollo ágil, cuyas principales características son:
      - Producción basada en procesos, el conocimiento es explícito.
      - Producción basada en personas, el conocimiento es tácito. 
 ## Enlaces de interés de la página Agile Alliance
-  https://www.agilealliance.org/resources/sessions/organizational-agility-its-not-a-sprint-its-a-marathon/
+  https://www.agilealliance.org/resources/sessions/organizational-agility-its-not-a-sprint-imarathon/
+  https://www.agilealliance.org/resources/sessions/managing-technical-debt-in-software-projects-using-scrum-an-action-research/
+
