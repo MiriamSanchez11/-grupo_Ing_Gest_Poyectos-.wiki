@@ -13,7 +13,9 @@ No superar 300 palabras
 
 ## Preguntas de comprensión
 
- 2. Tipos de Roles  del equipo Scrum:
+Pregunta 2
+
+Tipos de Roles  del equipo Scrum:
 
    A. Comprometidos:
 
