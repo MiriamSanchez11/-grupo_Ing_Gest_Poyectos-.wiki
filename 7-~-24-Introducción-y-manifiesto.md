@@ -5,8 +5,6 @@ No superar 300 palabras
 
 ## Glosario de términos
 
-<p style=»text-align: justify;»>
-
 * <u> Empresas del conocimientos</u> : Empresas que crean productos o servicios apoyándose más en el conocimiento que en los procesos y herramientas.
 
 * <u> Ingeniería de procesos</u>: Metodología científica que tiene por objeto el empleo de procesos de calidad para garantizar así el mejor resultado sin necesidad de disponer de gente brillante o con una formación muy cualificada.
@@ -30,7 +28,6 @@ completo. Asigna al rol de gestor del proyecto la responsabilidad de su resoluci
 
 * <u> Agilidad</u>: Capacidad de adaptarse de manera efectiva a un cambio en un entorno cambiante. Se centra en el conocimiento, cultura y talento de las personas. 
 
-</p>
 ## Diagrama conceptual
 
 ![](https://github.com/MiriamSanchez11/-grupo_Ing_Gest_Poyectos-/blob/main/WhatsApp%20Image%202021-03-16%20at%2016.50.10.jpeg)
@@ -39,7 +36,7 @@ completo. Asigna al rol de gestor del proyecto la responsabilidad de su resoluci
 
 
 ## Preguntas de comprensión
-<p style=»text-align: justify;»>
+
 1. Explica por qué nacen la gestión agil y la gestión predictiva.
 
 Estos dos métodos nuevos son necesarios a partir de los 60 debido a que la informática y el software evolucionan, y sus aplicaciones con ellas. Estos dos métodos se adaptan mejor a la versatilidad que requieren los nuevos proyectos
@@ -70,7 +67,6 @@ SCRUM es un modelo de desarrollo ágil, cuyas principales características son:
   - CONOCIMIENTO
      - Producción basada en procesos, el conocimiento es explícito.
      - Producción basada en personas, el conocimiento es tácito. 
-</p>
 
 ## Enlaces de interés de la página Agile Alliance
   https://www.agilealliance.org/resources/sessions/organizational-agility-its-not-a-sprint-imarathon/
