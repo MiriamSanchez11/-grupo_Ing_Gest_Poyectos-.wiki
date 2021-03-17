@@ -19,14 +19,14 @@ Tipos de Roles  del equipo Scrum:
 
    A. Comprometidos:
 
-     • Propietario del producto: es la persona responsable de lograr el mayor valor de producto para los clientes, usuarios y resto de implicados.
+     -Propietario del producto: es la persona responsable de lograr el mayor valor de producto para los clientes, usuarios y resto de implicados.
 
-     • Desarrolladores: grupo o grupos de trabajo que desarrollan el producto.
+     -Desarrolladores: grupo o grupos de trabajo que desarrollan el producto.
 
    B. Implicados:
 
-     • Otras partes interesadas: dirección, gerencias, comerciales, marketing,etc.
-     • Scrum master: persona responsable del funcionamiento de scrum como marco de trabajo en la organización.
+     -Otras partes interesadas: dirección, gerencias, comerciales, marketing,etc.
+     -Scrum master: persona responsable del funcionamiento de scrum como marco de trabajo en la organización.
 
   3. ¿ Qué actividades y prácticas constituyen la rutina de trabajo en Scrum?-EVENTOS
 
