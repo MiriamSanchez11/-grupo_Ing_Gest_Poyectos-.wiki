@@ -49,11 +49,26 @@ La división del trabajo en sprints, que tienen una duración fija y constante (
 
 ## Enlaces de interés de la página Agile Alliance
 [Scrum Framework: Scrum Roles, Artifacts, and Events](https://attractgroup.com/blog/scrum-framework-scrum-roles-artifacts-and-events/)
-[What is Scrum?: The roles, events, and artifacts explained](https://medium.com/serious-scrum/what-is-scrum-df653821cd1)
-En estos enlaces se explican las bases del ***ciclo scrum***: los roles, eventos y artefactos en los que se fundamenta. Además está acompañado por una serie de imágenes, esquemas y vídeos bastante ilustrativos.
+
+[What is Scrum? The roles, events, and artifacts explained](https://medium.com/serious-scrum/what-is-scrum-df653821cd1)
+
+En estos dos enlaces se explican las bases del ***ciclo scrum***: los roles, eventos y artefactos en los que se fundamenta. Además está acompañado por una serie de imágenes, esquemas y vídeos bastante ilustrativos.
+
+-------------------------------------------------------------------------------------------------------------------------------
 
 [Scrum Master](https://www.agilealliance.org/glossary/scrum-master/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'scrum*20master))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
 
+En el anterior enlace se explica detalladamente el rol que desempeña un ***scrum master*** a la hora de gestionar un proyecto, analizando las  facultades que se espera que tenga, los objetivos a alcanzar o los beneficios que tiene el tenerlo en el equipo.
+
+------------------------------------------------------------------------------------------------------------------------------
+
 [Sprint Planning](https://www.agilealliance.org/glossary/sprint-planning/#q=~(infinite~false~filters~(postType~(~'page~'post~'aa_book~'aa_event_session~'aa_experience_report~'aa_glossary~'aa_research_paper~'aa_video)~tags~(~'sprint*20planning))~searchTerm~'~sort~false~sortDirection~'asc~page~1))
 
+Analiza los conceptos fundamentales para entender el significado de Sprint: qué es, quién se encarga de su planificación o cómo está estructurado.
+
+-------------------------------------------------------------------------------------------------------------------------------
+
+
 [Organizational Agility: It’s Not a Sprint, It’s a Marathon](https://www.agilealliance.org/resources/sessions/organizational-agility-its-not-a-sprint-its-a-marathon/)
+
+En esta web están enlazados también enlaces y páginas interesantes sobre el concepto de agilidad a la hora de gestionar un proyecto.
