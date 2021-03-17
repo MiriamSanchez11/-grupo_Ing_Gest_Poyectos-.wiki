@@ -13,7 +13,7 @@ No superar 300 palabras
 
 ## Preguntas de comprensión
 
-Pregunta 2
+**Pregunta 2**
 
 Tipos de Roles  del equipo Scrum:
 
@@ -25,10 +25,11 @@ Tipos de Roles  del equipo Scrum:
 
    B. Implicados:
 
-     -Otras partes interesadas: dirección, gerencias, comerciales, marketing,etc.
-     -Scrum master: persona responsable del funcionamiento de scrum como marco de trabajo en la organización.
+   -Otras partes interesadas: dirección, gerencias, comerciales, marketing,etc.
+   -Scrum master: persona responsable del funcionamiento de scrum como marco de trabajo en la organización.
 
-  3. ¿ Qué actividades y prácticas constituyen la rutina de trabajo en Scrum?-EVENTOS
+**Pregunta 3**
+¿ Qué actividades y prácticas constituyen la rutina de trabajo en Scrum?-EVENTOS
 
     A. Sprint(iterración) es el núcleo fundamental de scrum, en torno al que se organizan todos los demás.
  Es el nombre que recibe cada etapa de trabajo con un objetivo concreto dentro del proyecto. 
