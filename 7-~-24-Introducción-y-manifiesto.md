@@ -1,10 +1,12 @@
 
-
 ## Resumen de contenidos
 No superar 300 palabras
 
 
 ## Glosario de términos
+
+<p style=»text-align: justify;»> Metodología científica que tiene por objeto el empleo de procesos de calidad para garantizar así el mejor resultado sin necesidad de disponer de gente brillante o con una formación muy cualificada.
+ </p>
 
 * <u> Empresas del conocimientos</u> : Empresas que crean productos o servicios apoyándose más en el conocimiento que en los procesos y herramientas.
 
