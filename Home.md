@@ -17,7 +17,7 @@ Somos el equipo de trabajo <identificador de grupo de teoría> de la Universidad
 
 * Paula Rastrilla Gutiérrez @paularg14
 
-* Felicia Raducea
+* Felicia Raducea @FeliRad-sum
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum.
 
