@@ -3,7 +3,18 @@
 
 
 ## Resumen de contenidos
-No superar 300 palabras
+El ciclo estándar de Scrum se basa en: 
+* revisión de las iteraciones
+* desarrollo incremental
+* solapamiento de fases
+* autogestión
+* colaboración
+Todo ello por medio de 3 componentes: 
+ - El equipo Scrum, quienes poseen distintos niveles de compromiso e implicación. Compuesto por los roles de:
+   - Desarrollador, encargados de realizar el incremento del Sprint. Pueden trabajar en equipo (colaboración y propósito común) o en grupo de trabajo (asignación específica de tareas). 
+   - Propietario del producto, toma las decisiones del cliente. A cargo de la pila del producto y de las historias de usuario. 
+   - Scrum Master, responsable del cumplimiento de las reglas de marco del Scrum. 
+
 
 ## Glosario de términos
 * <u> Artefactos de scrum</u>: son sus herramientas, sus bloques de construcción elementales. Ayudan a los <<roles>> durante los <<eventos>>. Garantizan la transparencia y el registro de la información fundamental del proceso de Scrum. Son los productos que cimientan la productividad y la calidad de cualquier proyecto.
