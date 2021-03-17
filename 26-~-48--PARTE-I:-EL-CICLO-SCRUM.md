@@ -9,6 +9,7 @@ El ciclo estándar de Scrum se basa en:
 * solapamiento de fases
 * autogestión
 * colaboración
+
 Todo ello por medio de 3 componentes: 
  - El equipo Scrum, quienes poseen distintos niveles de compromiso e implicación. Compuesto por los roles de:
    - Desarrollador, encargados de realizar el incremento del Sprint. Pueden trabajar en equipo (colaboración y propósito común) o en grupo de trabajo (asignación específica de tareas). 
