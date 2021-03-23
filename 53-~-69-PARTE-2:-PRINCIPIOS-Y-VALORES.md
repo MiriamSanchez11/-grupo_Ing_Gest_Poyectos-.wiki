@@ -13,6 +13,19 @@
 
 * **Gráfico burn down**: Actualizado por los desarrolladores durante el sprint para monitorizar el ritmo de avance. Resulta útil para la detección temprana de desviaciones que puedan comprometer la entrega final del sprint. El avance ideal de un sprint estaría representado por la diagonal que reduce el esfuerzo pendiente de forma continua y gradual hasta el último día previsto, pero esto no es lo habitual.
 
+* **Estimación de póquer**: Juego de planificación utilizado para conducir las reuniones en las que se estima el esfuerzo y la duración de las tareas.
+
+* **Kanban**: Popular técnica para gestionar, de forma visual, un flujo continuo de avance; sin dividir el trabajo en sprints de duración predeterminada. Se anotan las tareas (o historias de usuario) y el equipo las posiciona en el tablero. Su ubicación determina su estado. 
+
+* **Trabajo en pareja**: Más identificado en equipos de programación. Se les asigna a dos personas la ejecución de una misma terea, mientras uno de ellos la lleva a cabo, el otro está atento a lo que hace, realizando las observaciones que puedan ser procedentes.
+
+* **Técnicas a prueba de errores**: Aplicar modos de trabajo que impiden la producción de errores; bien para hacer imposible el error humano o para resaltar el error de forma evidente cuando se produce.
+
+* **Estimación en la pared**: Estima y prioriza una lista de historias de usuario, normalmente la pila del producto.
+
+* **Gráfico de producto**: También conocido como burn up, representa la evolución previsible en función de la velocidad del equipo. Suele basarse en tres estimaciones: pesimista, realista y optimista.
+
+
 
 ## Diagrama conceptual
 
