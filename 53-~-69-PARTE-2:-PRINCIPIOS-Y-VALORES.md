@@ -20,10 +20,10 @@ Los principios del scrum son:
 - Ritmo de trabajo sostenible: Ritmo que pueda sostenerse en el tiempo de manera saludable, en equilibrio con la creatividad y productividad.
 - Atención continua a la excelencia: Uso de técnicas que garantizan la calidad de productos y servicios, detectando los posibles errores en el menor tiempo posible.
 - Operativa visible: Información clara facilitando la colaboración y permitiendo conocer el estado  del producto por todo el equipo.
-- Cadencia y sincronización global: Principio relevante al sincronizar con varios equipos trabajando con productos relacionados. 
-- Personas sobre procesos: 
+- Cadencia y sincronización global: Principio relevante al sincronizar con varios equipos trabajando con productos relacionados, decidiendo la frecuencia de reuniones y fechas de entrega.
+- Personas sobre procesos:  La calidad del producto depende de la inteligencia colectiva del equipo y conocimiento tácito.
 
-
+Los valores son:
 
 
 
