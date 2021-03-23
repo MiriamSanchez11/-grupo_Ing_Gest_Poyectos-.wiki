@@ -3,6 +3,15 @@
 
 ## Glosario de términos
 
+* **Desarrolladores**: Todo el equipo de desarrolladores encargados de producir un incremento para el cliente con cada iteración, estos deben de ser conscientes del valor de su talento e inteligencia a nivel colectivo para conseguir mejorar sus resultados y métodos.
+
+* **Scrum master**: Garantiza que el marco scrum funcione para mantener el avance del equipo. La responsabilidad del funcionamiento del scrum en este rol puede agruparse de una manera u otra dependiendo del equipo encargado de gestionar el proyecto.
+
+* **Sprint**: garantiza una mejora continua, el ritmo de avance en iteraciones breves permite identificar hitos en los que pararse a reflexionar sobre la mejora de calidad del producto y los sistemas de trabajo.
+
+* **Revisión del sprint**: Entrega de valor: en este evento el equipo vuelve a colaborar directamente con el propietario del producto. Mejora continua: el propósito de la reunión es analizar el incremento generado, para sacar conclusiones que ayuden a perfilar el siguiente sprint.
+
+* **Gráfico burn down**: Actualizado por los desarrolladores durante el sprint para monitorizar el ritmo de avance. Resulta útil para la detección temprana de desviaciones que puedan comprometer la entrega final del sprint. El avance ideal de un sprint estaría representado por la diagonal que reduce el esfuerzo pendiente de forma continua y gradual hasta el último día previsto, pero esto no es lo habitual.
 
 
 ## Diagrama conceptual
