@@ -62,9 +62,8 @@ Todo ello por medio de 3 componentes:
    -Scrum master: persona responsable del funcionamiento de scrum como marco de trabajo en la organización.
 
 **Pregunta 3** ¿Qué actividades y prácticas constituyen la rutina de trabajo en Scrum?
-   A. Sprint(iterración) es el núcleo fundamental de scrum, en torno al que se organizan todos los demás.
- Es el nombre que recibe cada etapa de trabajo con un objetivo concreto dentro del proyecto. 
-La división del trabajo en sprints, que tienen una duración fija y constante (timeboxing) permite mantener el ritmo de avance.
+   
+   A. Sprint(iterración) es el núcleo fundamental de scrum, en torno al que se organizan todos los demás. Es el nombre que recibe cada etapa de trabajo con un objetivo concreto dentro del proyecto. La división del trabajo en sprints, que tienen una duración fija y constante (timeboxing) permite mantener el ritmo de avance.
 
    B. Reunión de planificación del sprint marca el inicio de cada sprint. En ella se determina cuál es el objetivo de éste y las tareas necesarias para conseguirlo.
 
