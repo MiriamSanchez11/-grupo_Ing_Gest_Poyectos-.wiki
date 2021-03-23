@@ -3,6 +3,8 @@
 
 ## Glosario de términos
 
+* **Ley de Parkinson**: Consiste en que el trabajo se expande hasta llenar el tiempo disponible para que este se termine. Debe evitarse de cara a alcanzar un ritmo de trabajo sostenible. 
+
 * **Desarrolladores**: Todo el equipo de desarrolladores encargados de producir un incremento para el cliente con cada iteración, estos deben de ser conscientes del valor de su talento e inteligencia a nivel colectivo para conseguir mejorar sus resultados y métodos.
 
 * **Scrum master**: Garantiza que el marco scrum funcione para mantener el avance del equipo. La responsabilidad del funcionamiento del scrum en este rol puede agruparse de una manera u otra dependiendo del equipo encargado de gestionar el proyecto.
