@@ -49,8 +49,12 @@ Los <u>valores del scrum</u> son:
 
 **2.) ¿Qué significa ser el propietario del producto?**
 
-
-***
+  *  Asertividad
+  *  Valoración del talento
+  *  Claridad
+  *  Confianza
+  *  Estructura desjerarquizada
+  *  Propósito común
 
 
 ## Enlaces de interés de la página Agile Alliance
