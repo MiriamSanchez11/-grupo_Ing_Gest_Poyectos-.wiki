@@ -8,16 +8,16 @@ El ciclo estándar de Scrum se basa en:
 * colaboración
 
 Todo ello por medio de 3 componentes: 
- - El equipo Scrum, quienes poseen distintos niveles de compromiso e implicación. Compuesto por los roles de:
+ - El **equipo Scrum**, quienes poseen distintos niveles de compromiso e implicación. Compuesto por los roles de:
    - Desarrollador, encargados de realizar el incremento del Sprint. Pueden trabajar en equipo (colaboración y propósito común) o en grupo de trabajo (asignación específica de tareas). 
    - Propietario del producto, toma las decisiones del cliente. A cargo de la pila del producto y de las historias de usuario. 
    - Scrum Master, responsable del cumplimiento de las reglas de marco del Scrum. 
- - Artefactos, las herramientas que ayudan al equipo durante los eventos.
+ - **Artefactos**, las herramientas que ayudan al equipo durante los eventos.
    - Pila del producto: inventario de funcionalidades, mejoras, tecnologías y corrección de errores que deben aplicarse al producto en los sprints, también llamados requisitos o historias de usuario, que se dividen en tareas menores.
    - Pila del sprint: lista de las tareas necesarias para construir las historias de usuario que se realizan en un sprint. Debe incluir: lista de tareas, persona responsable de cada tarea y estado en el que se encuentra.
    - Incremento: parte de producto producida en un sprint, que se encuentra en condiciones de ser entregada al cliente; por lo tanto terminada, probada y operativa.
    - Otros: gráfico de avance, gráfico de producto, definition of ready, definition of done.
- - Eventos: 
+ - **Eventos**: 
    - Sprint: núcleo de Scrum, cada etapa de trabajo con un objetivo concreto dentro del proyecto.
    - Reunión de planificación del sprint: Inicio del sprint, se marca su objetivo y las tareas necesarias.
    - Scrum diario: reunión diaria breve en la que se evalúa el ritmo de trabajo y cualquier impedimento.
