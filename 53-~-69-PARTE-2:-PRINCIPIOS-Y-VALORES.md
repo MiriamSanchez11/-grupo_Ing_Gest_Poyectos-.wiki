@@ -49,14 +49,16 @@ Los <u> principios del scrum </u> son:
 
 Los <u>valores del scrum</u> son:
 
-**2.) ¿Qué significa ser el propietario del producto?**
-
   *  Asertividad
   *  Valoración del talento
   *  Claridad
   *  Confianza
   *  Estructura desjerarquizada
   *  Propósito común
+
+**2.) ¿Qué significa ser el propietario del producto?**
+
+
 
 
 ## Enlaces de interés de la página Agile Alliance
