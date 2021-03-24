@@ -27,6 +27,7 @@
 
 * **Gráfico de producto**: También conocido como burn up, representa la evolución previsible en función de la velocidad del equipo. Suele basarse en tres estimaciones: pesimista, realista y optimista.
 
+* **Diagrama de Ishikawa**: También denominado "cola de pescado", o diagrama de espina, representa las relaciones causa-efecto sobre un problema. El eje central es el problema, alrededor del cual se disponen posibles causas. 
 
 
 ## Diagrama conceptual
