@@ -30,6 +30,8 @@ completo. Asigna al rol de gestor del proyecto la responsabilidad de su resoluci
 
 ## Diagrama conceptual
 
+
+
 ![](https://github.com/MiriamSanchez11/-grupo_Ing_Gest_Poyectos-/blob/main/WhatsApp%20Image%202021-03-16%20at%2016.50.10.jpeg)
 [Gráfico modelos de gestión](https://github.com/MiriamSanchez11/-grupo_Ing_Gest_Poyectos-/blob/main/Modelos%20de%20gesti%C3%B3n.png)
 
