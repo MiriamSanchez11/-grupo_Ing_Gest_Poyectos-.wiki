@@ -48,7 +48,7 @@ Todo ello por medio de 3 componentes:
 
 ## Preguntas de comprensión
 
-**Pregunta 2** Tipos de Roles  del equipo Scrum:
+**2.)Tipos de Roles  del equipo Scrum:**
 
    A. Comprometidos:
 
@@ -61,7 +61,7 @@ Todo ello por medio de 3 componentes:
    -Otras partes interesadas: dirección, gerencias, comerciales, marketing,etc.
    -Scrum master: persona responsable del funcionamiento de scrum como marco de trabajo en la organización.
 
-**Pregunta 3** ¿Qué actividades y prácticas constituyen la rutina de trabajo en Scrum?
+**3.)¿Qué actividades y prácticas constituyen la rutina de trabajo en Scrum?**
    
    A. Sprint(iterración) es el núcleo fundamental de scrum, en torno al que se organizan todos los demás. Es el nombre que recibe cada etapa de trabajo con un objetivo concreto dentro del proyecto. La división del trabajo en sprints, que tienen una duración fija y constante (timeboxing) permite mantener el ritmo de avance.
 
