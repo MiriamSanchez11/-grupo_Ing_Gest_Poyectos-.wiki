@@ -47,6 +47,12 @@ Todo ello por medio de 3 componentes:
 
 
 ## Preguntas de comprensión
+**1.)¿Cuál es la metodología para cada tarea?**
+
+En primer lugar se  hace una visión general del resultado que se desea y a partir de ella se
+especifica y da detalle a las funcionalidades que se desean obtener en primer lugar.
+Cada ciclo de desarrollo o iteración (sprint) finaliza con la entrega de una parte
+operativa del producto (incremento).En scrum, el equipo monitoriza la evolución de cada sprint en reuniones breves diarias donde se revisa el trabajo realizado por cada miembro el día anterior, y el previsto para el día actual. Estas reuniones son de tiempo cerrado, de 5 a 15 minutos máximo
 
 **2.)Tipos de Roles  del equipo Scrum:**
 
@@ -73,6 +79,14 @@ Todo ello por medio de 3 componentes:
 
    E. Retrospectiva del sprint: reunión al finalizar el sprint en la que el equipo analiza aspectos operativos de su forma de trabajo y crea un plan de mejoras, para aplicarlo en la siguiente iteración. 
 
+**4.)Describe los artefactos de scrum, así como los tipos más extendidos.**
+
+Los artefactos son bloques de construcción elementales. Estos ayudan a los integrantes del scrum durante las tareas.
+
+Hay tres tipos más conocidos:
+-Pila del producto: Registra y prioriza los requisitos desde el punto de vista del cliente. Esta se va a ver modificada según el proyecto se vaya desarrollando. La característica principal es que contiene la información viva, en continua evoución. Este carácter dinámico permite que el producto se adapte a circunstancias cambiantes.Su objetivo es describir el estado que tendrá el producto en el futuro y que dibuja la visión compartida por el equipo para planificar.
+-Pila del sprint: Refleja los requisitos desde el punto de vista del equipo. Es la lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint.
+-Incremento: Es la parte de producto producida en un sprint que se encuentra en condiciones de ser entregada al cliente.
 
 ## Enlaces de interés de la página Agile Alliance
 [Scrum Framework: Scrum Roles, Artifacts, and Events](https://attractgroup.com/blog/scrum-framework-scrum-roles-artifacts-and-events/)
