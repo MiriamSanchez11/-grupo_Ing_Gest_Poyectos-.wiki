@@ -3,7 +3,7 @@
 
 ## Glosario de términos
 
-* <u> Ley de Parkinson <u> *: Consiste en que el trabajo se expande hasta llenar el tiempo disponible para que este se termine. Debe evitarse de cara a alcanzar un ritmo de trabajo sostenible. 
+*Ley de Parkinson *: Consiste en que el trabajo se expande hasta llenar el tiempo disponible para que este se termine. Debe evitarse de cara a alcanzar un ritmo de trabajo sostenible. 
 
 * <u> Desarrolladores <u>: Todo el equipo de desarrolladores encargados de producir un incremento para el cliente con cada iteración, estos deben de ser conscientes del valor de su talento e inteligencia a nivel colectivo para conseguir mejorar sus resultados y métodos.
 
