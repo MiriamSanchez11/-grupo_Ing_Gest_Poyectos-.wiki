@@ -36,17 +36,17 @@ completo. Asigna al rol de gestor del proyecto la responsabilidad de su resoluci
 
 ## Preguntas de comprensión
 
-1. Explica por qué nacen la gestión agil y la gestión predictiva.
+**1.) Explica por qué nacen la gestión agil y la gestión predictiva.**
 
 Estos dos métodos nuevos son necesarios a partir de los 60 debido a que la informática y el software evolucionan, y sus aplicaciones con ellas. Estos dos métodos se adaptan mejor a la versatilidad que requieren los nuevos proyectos
 
-2. Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
+**2. Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
 documentación exhaustiva" y "valoramos más la colaboración con el cliente que la negociación
 contractual" y "valoramos más la respuesta al cambio que el seguimiento de un plan" así como sus ventajas en el desarrollo de software y productos relacionados.
 
-3. Resume los objetivos comunes que persiguen los 12 principios del manifiesto ágil y sus aplicaciones.
+**3.) Resume los objetivos comunes que persiguen los 12 principios del manifiesto ágil y sus aplicaciones.**
 
-4. ¿Qué es SCRUM y cuáles son sus principales características?
+**4.) ¿Qué es SCRUM y cuáles son sus principales características?**
 
 SCRUM es un modelo de desarrollo ágil, cuyas principales características son:
  - Se conforma de equipos autónomos y autogestionados, compartiendo conocimiento de forma abierta y aprendiendo juntos.
@@ -54,7 +54,7 @@ SCRUM es un modelo de desarrollo ágil, cuyas principales características son:
  - La calidad del resultado se basa en el conocimiento tácito de las personas y su creatividad, en vez de basarse en la calidad de los procesos empleados.
  - Se trabaja solapando las diferentes fases del desarrollo, en lugar de cumplimentar las fases en un ciclo secuencial o "en cascada", una tras otra.
 
-5. Indica brevemente los tipos de desarrollo de proyectos, las distintas formas de trabajo y los modelos de conocimiento. 
+**5.) Indica brevemente los tipos de desarrollo de proyectos, las distintas formas de trabajo y los modelos de conocimiento.**
   - DESARROLLO
      - Desarrollo completo, se conoce la descripción de lo que se desea obtener desde el principio del proyecto.
      - Desarrollo incremental, la descripción de lo que se desea obtener no se conoce al principio. Se subdivide en:
