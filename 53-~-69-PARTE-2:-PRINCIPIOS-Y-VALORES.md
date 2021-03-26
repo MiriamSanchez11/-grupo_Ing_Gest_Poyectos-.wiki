@@ -49,7 +49,6 @@ Los <u> principios del scrum </u> son:
 - _Personas sobre procesos_:  La calidad del producto depende de la inteligencia colectiva del equipo y conocimiento tácito.
 
 Los <u>valores del scrum</u> son:
-
   *  Asertividad
   *  Valoración del talento
   *  Claridad
@@ -59,7 +58,7 @@ Los <u>valores del scrum</u> son:
 
 **2.) ¿Qué significa ser el propietario del producto?**
 
-Es el responsable de la pila del producto, es el encargado de gestionarla y priorizar los requisitos, con actitud proactiva y realizando cambios cuando sea necesario. Por tanto, hace posible la entrega continua y temprana de valor, representando al cliente y comunicando su visión al resto del equipo.
+Es el responsable de la pila del producto, es el encargado de gestionarla y priorizar los requisitos, con actitud proactiva y realizando cambios cuando sea necesario. Por tanto, hace posible la entrega continua y temprana de valor, representando al cliente y comunicando su visión al resto del equipo. Su actitud es clave para facilitar una comunicación honesta y fluida.
 
 
 ## Enlaces de interés de la página Agile Alliance
