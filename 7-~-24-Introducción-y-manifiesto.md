@@ -70,5 +70,9 @@ SCRUM es un modelo de desarrollo ágil, cuyas principales características son:
 ## Enlaces de interés de la página Agile Alliance
   https://www.agilealliance.org/resources/sessions/organizational-agility-its-not-a-sprint-imarathon/
 
+***
   [Gestión de la deuda técnica en proyectos de software con Scrum: una investigación de acción](https://www.agilealliance.org/resources/sessions/managing-technical-debt-in-software-projects-using-scrum-an-action-research/)
+
+***
+
 
