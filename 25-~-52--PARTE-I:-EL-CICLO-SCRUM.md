@@ -88,6 +88,11 @@ Hay tres tipos más conocidos:
 -Pila del sprint: Refleja los requisitos desde el punto de vista del equipo. Es la lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint.
 -Incremento: Es la parte de producto producida en un sprint que se encuentra en condiciones de ser entregada al cliente.
 
+**5.)Diferencia entre tiempo real y tiempo ideal**
+
+El tiempo ideal es el tiempo que nos costaría realizar una tarea en un estado de flujo, concentrados y sin ninguna distracción o impedimento. Mientras que el real comprende los contratiempos que se producen al trabajar en equipo. Es importante ser conscientes de la diferencia por tanto entre el
+«tiempo ideal» y el «tiempo real» a la hora de estimar.
+
 ## Enlaces de interés de la página Agile Alliance
 [Scrum Framework: Scrum Roles, Artifacts, and Events](https://attractgroup.com/blog/scrum-framework-scrum-roles-artifacts-and-events/)
 
