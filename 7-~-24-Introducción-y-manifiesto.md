@@ -79,7 +79,7 @@ El anterior enlace presenta la metodología ágil y su aplicación en el desarro
 
 ***
 
-[Agile basics] (https://www.agilealliance.org/agile101/agile-basics/) 
+[Agile basics](https://www.agilealliance.org/agile101/agile-basics/) 
 
 El anterior enlace incluye videos introductorios a la metodología ágil.
 
