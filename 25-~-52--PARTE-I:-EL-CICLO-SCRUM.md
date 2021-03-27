@@ -47,14 +47,12 @@ Todo ello por medio de 3 componentes:
 
 
 ## Preguntas de comprensión
-**1.)¿Cuál es la metodología para cada tarea?**
+**1.) ¿Cuál es la metodología para cada tarea?**
 
-En primer lugar se  hace una visión general del resultado que se desea y a partir de ella se
-especifica y da detalle a las funcionalidades que se desean obtener en primer lugar.
-Cada ciclo de desarrollo o iteración (sprint) finaliza con la entrega de una parte
-operativa del producto (incremento).En scrum, el equipo monitoriza la evolución de cada sprint en reuniones breves diarias donde se revisa el trabajo realizado por cada miembro el día anterior, y el previsto para el día actual. Estas reuniones son de tiempo cerrado, de 5 a 15 minutos máximo
+En primer lugar se  hace una visión general del resultado que se desea y a partir de ella se especifica y da detalle a las funcionalidades que se desean obtener en primer lugar.
+Cada ciclo de desarrollo o iteración (sprint) finaliza con la entrega de una parte operativa del producto (incremento). En scrum, el equipo monitoriza la evolución de cada sprint en reuniones breves diarias donde se revisa el trabajo realizado por cada miembro el día anterior, y el previsto para el día actual. Estas reuniones son de tiempo cerrado, de 5 a 15 minutos máximo.
 
-**2.)Tipos de Roles  del equipo Scrum:**
+**2.) Tipos de Roles  del equipo Scrum:**
 
    A. Comprometidos:
 
@@ -65,33 +63,35 @@ operativa del producto (incremento).En scrum, el equipo monitoriza la evolución
    B. Implicados:
 
    -Otras partes interesadas: dirección, gerencias, comerciales, marketing,etc.
+   
    -Scrum master: persona responsable del funcionamiento de scrum como marco de trabajo en la organización.
 
-**3.)¿Qué actividades y prácticas constituyen la rutina de trabajo en Scrum?**
+**3.) ¿Qué actividades y prácticas constituyen la rutina de trabajo en Scrum?**
    
    A. Sprint(iterración) es el núcleo fundamental de scrum, en torno al que se organizan todos los demás. Es el nombre que recibe cada etapa de trabajo con un objetivo concreto dentro del proyecto. La división del trabajo en sprints, que tienen una duración fija y constante (timeboxing) permite mantener el ritmo de avance.
 
    B. Reunión de planificación del sprint marca el inicio de cada sprint. En ella se determina cuál es el objetivo de éste y las tareas necesarias para conseguirlo.
 
-   C. Scrum diario o breve reunión diaria en la que el equipo hace punto de situación para confirmar que se está avanzando al ritmo adecuado, o si hay algún impedimento detectarlo y actuar en consecuencia lo antes posible.El protocolo más frecuente es que cada miembro informe de lo realizado el día anterior, lo que tiene previsto hacer a continuación y si prevé algún impedimento. Cada persona actualiza en la pila del sprint el tiempo o esfuerzo pendiente de sus tareas, y con esta información se actualiza a su vez el gráfico con el que el equipo monitoriza el avance del sprint: el gráfico de avance o burn down.
+   C. Scrum diario o breve reunión diaria en la que el equipo hace punto de situación para confirmar que se está avanzando al ritmo adecuado, o si hay algún impedimento detectarlo y actuar en consecuencia lo antes posible. El protocolo más frecuente es que cada miembro informe de lo realizado el día anterior, lo que tiene previsto hacer a continuación y si prevé algún impedimento. Cada persona actualiza en la pila del sprint el tiempo o esfuerzo pendiente de sus tareas, y con esta información se actualiza a su vez el gráfico con el que el equipo monitoriza el avance del sprint: el gráfico de avance o burn down.
 
    D. Revisión del sprint: análisis e inspección del «incremento» generado, y adaptación de la pila del producto si resulta necesario.
 
    E. Retrospectiva del sprint: reunión al finalizar el sprint en la que el equipo analiza aspectos operativos de su forma de trabajo y crea un plan de mejoras, para aplicarlo en la siguiente iteración. 
 
-**4.)Describe los artefactos de scrum, así como los tipos más extendidos.**
+**4.) Describe los artefactos de scrum, así como los tipos más extendidos.**
 
 Los artefactos son bloques de construcción elementales. Estos ayudan a los integrantes del scrum durante las tareas.
 
 Hay tres tipos más conocidos:
--Pila del producto: Registra y prioriza los requisitos desde el punto de vista del cliente. Esta se va a ver modificada según el proyecto se vaya desarrollando. La característica principal es que contiene la información viva, en continua evoución. Este carácter dinámico permite que el producto se adapte a circunstancias cambiantes.Su objetivo es describir el estado que tendrá el producto en el futuro y que dibuja la visión compartida por el equipo para planificar.
--Pila del sprint: Refleja los requisitos desde el punto de vista del equipo. Es la lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint.
--Incremento: Es la parte de producto producida en un sprint que se encuentra en condiciones de ser entregada al cliente.
+- Pila del producto: Registra y prioriza los requisitos desde el punto de vista del cliente. Esta se va a ver modificada según el proyecto se vaya desarrollando. La característica principal es que contiene la información viva, en continua evoución. Este carácter dinámico permite que el producto se adapte a circunstancias cambiantes.Su objetivo es describir el estado que tendrá el producto en el futuro y que dibuja la visión compartida por el equipo para planificar.
 
-**5.)Diferencia entre tiempo real y tiempo ideal**
+- Pila del sprint: Refleja los requisitos desde el punto de vista del equipo. Es la lista de todas las tareas necesarias para construir las historias de usuario que se van a realizar en un sprint.
 
-El tiempo ideal es el tiempo que nos costaría realizar una tarea en un estado de flujo, concentrados y sin ninguna distracción o impedimento. Mientras que el real comprende los contratiempos que se producen al trabajar en equipo. Es importante ser conscientes de la diferencia por tanto entre el
-«tiempo ideal» y el «tiempo real» a la hora de estimar.
+- Incremento: Es la parte de producto producida en un sprint que se encuentra en condiciones de ser entregada al cliente.
+
+**5.) Diferencia entre tiempo real y tiempo ideal**
+
+El tiempo ideal es el tiempo que nos costaría realizar una tarea en un estado de flujo, concentrados y sin ninguna distracción o impedimento. Mientras que el real comprende los contratiempos que se producen al trabajar en equipo. Es importante ser conscientes de la diferencia por tanto entre el «tiempo ideal» y el «tiempo real» a la hora de estimar.
 
 ## Enlaces de interés de la página Agile Alliance
 [Scrum Framework: Scrum Roles, Artifacts, and Events](https://attractgroup.com/blog/scrum-framework-scrum-roles-artifacts-and-events/)
