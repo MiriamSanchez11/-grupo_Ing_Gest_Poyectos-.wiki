@@ -77,6 +77,8 @@ El anterior enlace presenta la metodología ágil y su aplicación en el desarro
 
 [Gestión de la deuda técnica en proyectos de software con Scrum: una investigación de acción](https://www.agilealliance.org/resources/sessions/managing-technical-debt-in-software-projects-using-scrum-an-action-research/)
 
+En el anterior enlace se habla de la metáfora de la deuda técnica, relacionada con artefactos inmaduros, incompletos o inadecuados en el ciclo de desarrollo de software que provocan mayores costos y menor calidad.
+
 ***
 
 [Agile basics](https://www.agilealliance.org/agile101/agile-basics/) 
