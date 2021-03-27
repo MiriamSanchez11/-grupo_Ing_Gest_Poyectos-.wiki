@@ -71,10 +71,15 @@ SCRUM es un modelo de desarrollo ágil, cuyas principales características son:
    
 [Agile 101](https://www.agilealliance.org/agile101/)
 
-***
-  [Gestión de la deuda técnica en proyectos de software con Scrum: una investigación de acción]
-(https://www.agilealliance.org/resources/sessions/managing-technical-debt-in-software-projects-using-scrum-an-action-research/)
+El anterior enlace presenta la metodología ágil y su aplicación en el desarrollo software. Se trata de una introducción a la historia y vertientes de la agilidad. 
 
 ***
 
+[Gestión de la deuda técnica en proyectos de software con Scrum: una investigación de acción](https://www.agilealliance.org/resources/sessions/managing-technical-debt-in-software-projects-using-scrum-an-action-research/)
+
+***
+
+[Agile basics] (https://www.agilealliance.org/agile101/agile-basics/) 
+
+El anterior enlace incluye videos introductorios a la metodología ágil.
 
