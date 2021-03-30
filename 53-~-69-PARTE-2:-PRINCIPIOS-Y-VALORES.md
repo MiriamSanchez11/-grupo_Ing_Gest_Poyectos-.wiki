@@ -1,4 +1,69 @@
 ## Resumen de contenidos
+ Los principios y valores de Scrum son la base del marco de Scrum desarrollados por modelos de gestión, y deben ser alineados con  las prácticas y herramientas  para asegurar la aplicación apropiada de Scrum.
+
+ Principios—soporte de las prácticas; valores—soporte de la cultura de la organización.
+
+  La finalidad de artefactos, eventos y otras técnicas ágiles es lograr que el trabajo se base en estos principios:
+
+ • Entrega de valor: colaboración continua cliente equipo.
+ 
+ • Mejora continua: efectividad y esfuerzo autocrítico para mejorar productos y servicios.
+
+ • Desarrollo iterativo e incremental: es el artefacto que delimita el trabajo de un incremento y sirve para marcar el pulso de avance.
+
+ • Ritmo de trabajo sostenible: ritmo de trabajo adecuado y controlado.
+
+ • Atención continua a la excelencia.
+
+ • Operativa visible: colaboración con información compartida. 
+
+ • Cadencia y sincronización global entre los diferentes equipos.
+
+ • Personas sobre procesos: la inteligencia colectiva del equipo es responsable directa de la calidad del producto.
+
+ Valores (la cultura de la empresa es la suma de sus características organizacionales y de gobernanza):
+
+ • Asertividad.
+
+ • Valoración del talento.
+ 
+ • Claridad.
+
+ • Confianza.
+
+ • Estructura desjerarquizada.
+ 
+ • Propósito común.
+
+ •Soporte directivo. 
+
+Las personas y sus roles (sin la influencia de ciertos valores culturales no se puede desarrollar el talento ni el compromiso):
+
+•El propietario del producto- responsable de la pila del producto.
+
+•Desarrolladores- responsables de producir un incremento para el cliente con cada iteración.
+
+•Scrum master-  garantiza que el marco scrum funcione.
+
+•Artefactos- facilitan el desarrollo de los principios ágiles:
+
+-Pila del producto;
+
+-Pila del sprint;
+ 
+-Incremento;
+
+•Prácticas para flexibilizar scrum:
+- Gráfico burn down;
+ - Estimación de póquer; 
+- Kanban;
+ - Trabajo en pareja; 
+- Técnicas a prueba de errores;
+ - Estimación en la pared; 
+- Gráfico de producto; 
+- Diagrama de espina; 
+- Diagrama de árbol.
+
 
 
 ## Glosario de términos
