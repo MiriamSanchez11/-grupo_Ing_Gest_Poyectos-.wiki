@@ -5,21 +5,14 @@
 
   La finalidad de artefactos, eventos y otras técnicas ágiles es lograr que el trabajo se base en estos principios:
 
-   -Entrega de valor: colaboración continua cliente equipo.
- 
-   -Mejora continua: efectividad y esfuerzo autocrítico para mejorar productos y servicios.
-
-   -Desarrollo iterativo e incremental: es el artefacto que delimita el trabajo de un incremento y sirve para marcar el pulso de avance.
-
-   -Ritmo de trabajo sostenible: ritmo de trabajo adecuado y controlado.
-
-   -Atención continua a la excelencia.
-
-   -Operativa visible: colaboración con información compartida. 
-
-   -Cadencia y sincronización global entre los diferentes equipos.
-
-   -Personas sobre procesos: la inteligencia colectiva del equipo es responsable directa de la calidad del producto.
+   * Entrega de valor: colaboración continua cliente equipo.
+   * Mejora continua: efectividad y esfuerzo autocrítico para mejorar productos y servicios.
+   * Desarrollo iterativo e incremental: es el artefacto que delimita el trabajo de un incremento y sirve para marcar el pulso de avance.
+   * Ritmo de trabajo sostenible: ritmo de trabajo adecuado y controlado.
+   * Atención continua a la excelencia.
+   * Operativa visible: colaboración con información compartida. 
+   * Cadencia y sincronización global entre los diferentes equipos.
+   * Personas sobre procesos: la inteligencia colectiva del equipo es responsable directa de la calidad del producto.
 
  Valores (la cultura de la empresa es la suma de sus características organizacionales y de gobernanza):
 
