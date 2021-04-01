@@ -38,7 +38,7 @@ completo. Asigna al rol de gestor del proyecto la responsabilidad de su resoluci
 
 **1.) Explica por qué nacen la gestión agil y la gestión predictiva.**
 
-Estos dos métodos nuevos son necesarios a partir de los 60 debido a que la informática y el software evolucionan, y sus aplicaciones con ellas. Estos dos métodos se adaptan mejor a la versatilidad que requieren los nuevos proyectos
+A gestión predictiva es la que podríamos definir como "clásica", basada en definir un plan y ejecutarlo, ajustándose lo máximo posible al planteamiento inicial. Tras la Revolución Industrial, este método de gestión comienza a quedarse escaso debido a la imposibilidad de controlar todas las variables que se ven involucradas en un proceso, siendo necesaria una gestión que se adapte mejor a los cambios que puedan darse durante el desarrollo del proyecto. Este método cobra especial importancia con el paso del tiempo, con el desarrollo de software y de sus diferentes aplicaciones.
 
 **2. Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
 documentación exhaustiva" y "valoramos más la colaboración con el cliente que la negociación
