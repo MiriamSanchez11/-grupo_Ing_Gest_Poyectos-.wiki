@@ -40,9 +40,19 @@ completo. Asigna al rol de gestor del proyecto la responsabilidad de su resoluci
 
 A gestión predictiva es la que podríamos definir como "clásica", basada en definir un plan y ejecutarlo, ajustándose lo máximo posible al planteamiento inicial. Tras la Revolución Industrial, este método de gestión comienza a quedarse escaso debido a la imposibilidad de controlar todas las variables que se ven involucradas en un proceso, siendo necesaria una gestión que se adapte mejor a los cambios que puedan darse durante el desarrollo del proyecto. Este método cobra especial importancia con el paso del tiempo, con el desarrollo de software y de sus diferentes aplicaciones.
 
-**2. Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
+**2.) Explica brevemente qué quieren decir las afirmaciones "valoramos más a los individuos y su interacción que a los procesos y sus herramientas","valoramos más el software que funciona, por encima de la
 documentación exhaustiva" y "valoramos más la colaboración con el cliente que la negociación
 contractual" y "valoramos más la respuesta al cambio que el seguimiento de un plan" así como sus ventajas en el desarrollo de software y productos relacionados.**
+
+La primera afirmación está relacionada con el valor humano de las capacidades personales priorizando para el desarrollo el talento de los participantes en el proyecto.
+
+La segunda trata sobre la priorización de la eficiencia del código ante unas explicaciones detalladas sobre el funcionamiento de este.
+
+La tercera se refiere a enfocar el trabajo como un proyecto en común con el cliente, para trabajar por la conformidad de ambas partes, por encima de unas condiciones establecidas a las que se pueden añadir mayores o menores variables.
+
+La última de las afirmaciones es la que mejor engloba todas las demás, puesto a que el manifiesto ágil está contenido en ella, lo más importante es centrarse en la adaptación rápida para la optimización de tiempo y obtención de resultados.
+
+Estas cuatro afirmaciones combinadas ayudan a agilizar y mejorar el proceso de gestión de proyectos de software,  teniendo en cuenta a su vez y mejorando las condiciones de trabajo de las personas involucradas.  
 
 **3.) Resume los objetivos comunes que persiguen los 12 principios del manifiesto ágil y sus aplicaciones.**
 
