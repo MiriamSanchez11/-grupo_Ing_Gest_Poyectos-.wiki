@@ -56,6 +56,8 @@ Estas cuatro afirmaciones combinadas ayudan a agilizar y mejorar el proceso de g
 
 **3.) Resume los objetivos comunes que persiguen los 12 principios del manifiesto ágil y sus aplicaciones.**
 
+Los objetivos perseguidos por este tipo de gestión son la mejora de tiempo de respuesta, la adaptación al cambio, las mejoras de trato al cliente, las mejoras en la calidad de los servicios, la participación y la colaboración entre individuos y la rapidez de obtención de software funcional.
+
 **4.) ¿Qué es SCRUM y cuáles son sus principales características?**
 
 SCRUM es un modelo de desarrollo ágil, cuyas principales características son:
