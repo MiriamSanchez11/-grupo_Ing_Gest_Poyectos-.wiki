@@ -26,6 +26,20 @@ Todo ello por medio de 3 componentes:
 
 ## Glosario de términos
 
+* <u> Sprint</u>: Siguiendo la técnica de tiempo prefijado, es la duración asignada de una iteración, su duración varía en función del tipo de proyecto, tras su finalización se estudia el producto obtenido, este evento contiene todos los involucrados en el proyecto.
+
+* <u> Desarrollo incremental</u>: Es el tipo de desarrollo por el que se obtienen mejoras al final de cada iteración, aumentos de producto final constantes.
+
+* <u> Duración del sprint</u>: Es el tiempo prefijado antes de comenzar el desarrollo del proyectos que se deja a cada iteración del proceso.
+
+* <u> Autogestión</u>: Se refiere a la propia administración de recursos, tiempos y trabajos por parte de los propios involucrados en cada equipo de scrum.
+
+* <u> Roles comprometidos e implicados</u>: La diferencia entre estos roles es su grado de participación en el proyecto, los roles comprometidos son los que más arriesgan con el proyecto , mientras que los implicados están afectados de manera más tangencial.
+
+* <u> Propietario del producto</u>: El involucrado con mayor responsabilidad dentro del desarrollo del producto. Es responsable tanto de la obtención de altos valores como de buenos resultados, de las presentaciones, de la gestion, de comunicarse con el responsable del scrum etc.
+
+* <u> Desarrollador</u>: Son los profesionales que se encargan del proyecto y sus avances, trabajando en cada sprint para sacar adelante las tareas pendientes en cada uno de ellos. 
+
 * <u> Artefactos de scrum</u>: son sus herramientas, sus bloques de construcción elementales. Ayudan a los <<roles>> durante los <<eventos>>. Garantizan la transparencia y el registro de la información fundamental del proceso de Scrum. Son los productos que cimientan la productividad y la calidad de cualquier proyecto.
 
 * <u> Pila del producto</u>: Es el inventario de funcionalidades, mejoras, tecnología y corrección de errores que deben incorporarse al producto a través de los sucesivos sprints. Representa todo aquello que esperan cliente, usuarios y demás partes interesadas. Todo lo que suponga un trabajo que debe realizar el equipo debe estar reflejado en esta pila.
