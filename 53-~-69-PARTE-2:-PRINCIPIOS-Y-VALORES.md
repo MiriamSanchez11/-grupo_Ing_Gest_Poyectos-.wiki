@@ -51,11 +51,9 @@ Prácticas para flexibilizar scrum:
 
 * <u> Ley de Parkinson </u>: Consiste en que el trabajo se expande hasta llenar el tiempo disponible para que este se termine. Debe evitarse de cara a alcanzar un ritmo de trabajo sostenible. 
 
-* <u> Desarrolladores </u>: Todo el equipo de desarrolladores encargados de producir un incremento para el cliente con cada iteración, estos deben de ser conscientes del valor de su talento e inteligencia a nivel colectivo para conseguir mejorar sus resultados y métodos.
+* <u> Estructura desjerarquizada </u>: Valor ágil aplicado en scrum que consiste en la existencia de pocos niveles de intervención de gestión, de forma que todo el equipo es mucho más productivo al estar directamente involucrado en la toma de decisiones.
 
 * <u> Scrum master </u>: Garantiza que el marco scrum funcione para mantener el avance del equipo. La responsabilidad del funcionamiento del scrum en este rol puede agruparse de una manera u otra dependiendo del equipo encargado de gestionar el proyecto.
-
-* <u> Sprint </u>: garantiza una mejora continua, el ritmo de avance en iteraciones breves permite identificar hitos en los que pararse a reflexionar sobre la mejora de calidad del producto y los sistemas de trabajo.
 
 * <u> Revisión del sprint </u>: Entrega de valor: en este evento el equipo vuelve a colaborar directamente con el propietario del producto. Mejora continua: el propósito de la reunión es analizar el incremento generado, para sacar conclusiones que ayuden a perfilar el siguiente sprint.
 
@@ -75,6 +73,7 @@ Prácticas para flexibilizar scrum:
 
 * <u> Diagrama de Ishikawa </u>: También denominado "cola de pescado", o diagrama de espina, representa las relaciones causa-efecto sobre un problema. El eje central es el problema, alrededor del cual se disponen posibles causas. 
 
+* <u> Diagrama de árbol </u>: Es una estructura que permite representar los medios o recursos (situados en las "raíces") con los que se pretende solucionar un problema (situado en el "tronco") y los posibles resultados (situados en las "ramas"). Se utiliza para alcanzar conclusiones positivas desde el análisis de una situación problemática.
 
 ## Diagrama conceptual
 
