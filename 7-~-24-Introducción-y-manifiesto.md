@@ -1,6 +1,31 @@
 
 ## Resumen de contenidos
-No superar 300 palabras
+La gestión ágil surgió como oposición a la gestión de proyectos predictiva. En 1968, durante la «crisis del software», la organización OTAN celebró la primera conferencia centrada en analizar los problemas de la programación. Esto se tradujo en el intento de aplicar ingeniería de procesos al software, surgiendo así la «ingeniería del software».
+
+En 2001, Kent Beck convocó a profesionales, los cuales eran críticos de los modelos de producción basados en procesos, para discutir sobre los procesos empleados por los equipos de programación. Finalmente, resumieron en cuatro postulados lo que ha quedado denominado como Manifiesto Ágil, que son los valores sobre los que se asientan estos métodos, y son:
+* Valorar más a los individuos y su interacción que a los procesos y las herramientas.
+* Priorizar el software que funciona por encima de la documentación exhaustiva.
+* Predominar la colaboración con el cliente frente a la negociación contractual.
+* Primar la respuesta al cambio sobre el seguimiento de un plan.
+
+Scrum es un modelo de desarrollo ágil caracterizado por:
+* Equipos autónomos y autogestionados que comparten su conocimiento de forma abierta y aprenden juntos. 
+* Una estrategia de desarrollo incremental.
+* Basar la calidad del resultado en el conocimiento tácito de las personas y su creatividad.
+* Solapar las diferentes fases del desarrollo.
+
+Desde los 80 se han desarrollado muchos modelos y prácticas para mejorar la calidad y eficiencia de los proyectos
+Los tres primeros conceptos son:
+1. Desarrollo
+El desarrollo del proyecto puede darse de forma completa, de manera que la descripción de lo que se desea obtener está disponible al inicio del proyecto y es completa y detallada; o incremental, en el cual la descripción completa de lo que se desea obtener no está disponible al inicio.
+2. Trabajo
+La forma de trabajar puede ser secuencial si se divide el trabajo en fases; o concurrente si se solapan en el tiempo las diferentes fases.
+3. Conocimiento
+Los diferentes modelos pueden ubicar el conocimiento, en la producción basada en procesos si el conocimiento es explícito y la calidad del resultado se encuentra en los procesos y la tecnología empleada, o bien en la producción basada en las personas si el conocimiento es tácito y la calidad del resultado depende de la experiencia de los miembros de la organización.
+
+Los modelos de gestión son: 
+* La gestión predictiva: cuyo fin es ofrecer resultados predecibles, el tipo de desarrollo es «completo» y se emplean prácticas de planificación tradicional. Los proyectos que sigan este modelo emplean ingeniería secuencial y producción basada en procesos.
+* La gestión evolutiva: tiene como objetivo entregar lo antes posible un producto mínimo viable, e incrementar su valor de forma continua. Emplea una estrategia de solapamiento de las fases de trabajo y desarrollo incremental. Puede llevarse a cabo con producción basada en procesos o con producción basada en personas.
 
 
 ## Glosario de términos
