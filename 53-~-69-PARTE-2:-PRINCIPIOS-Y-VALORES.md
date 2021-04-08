@@ -110,6 +110,7 @@ Es el responsable de la pila del producto, es el encargado de gestionarla y prio
 **3.) ¿Cuáles son las dos prácticas más empleadas en la formación inicial del marco scrum? Explícalas brevemente y cita tres más.**
 
 Las dos prácticas más empleadas son el gráfico burn down y la estimación póquer. Cabe destacar también el trabajo en pareja, la estimación en la pared y el gráfico de producto.
+
 El **gráfico burn down** se emplea para detectar tempranamente las desviaciones que pueden llegar a comprometer la entrega final del sprint.
 El avance perfecto de un sprint se representa mediante la diagonal que disminuye el esfuerzo pendiente de forma constante y escalonada hasta el último día del sprint. Si la línea se sitúa varios días por encima de la diagonal quiere decir que hemos subestimado el sprint, es decir, se necesita más tiempo para este sprint. Si por el contrario la línea se encuentra por debajo de la diagonal, el sprint será finalizado antes de lo esperado.
 El eje de ordenadas o eje Y representa los puntos de trabajo que faltan por realizar, mientras que en el eje de abscisas se representan los días del sprint.
