@@ -126,3 +126,4 @@ En el **diagrama en árbol** las causas y el origen del problema se ven represen
 
 
 ## Enlaces de interés de la página Agile Alliance
+https://www.agilealliance.org/resources/sessions/agile-teams-collaboration-whats-new-about-agile/
