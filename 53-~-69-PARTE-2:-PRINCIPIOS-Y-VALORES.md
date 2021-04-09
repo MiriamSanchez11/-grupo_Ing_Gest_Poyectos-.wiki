@@ -127,16 +127,34 @@ En el **diagrama en árbol** las causas y el origen del problema se ven represen
 
 ## Enlaces de interés de la página Agile Alliance
 https://www.agilealliance.org/resources/sessions/agile-teams-collaboration-whats-new-about-agile/
+
 Este enlace es de interés por su contenido en cuanto a la participación y los valores humanos de un proyecto
 
+***
+
+
 https://www.agilealliance.org/agile101/12-principles-behind-the-agile-manifesto/
+
 En cuanto a este enlace, presenta los 12 principios por los que se rige el manifiesto ágil
 
+***
+
+
 https://www.agilealliance.org/code_of_conduct/
+
 El enlace anterior presenta el código de conducta, las normas a seguir influenciadas por los valores del método
 
+***
+
+
 https://www.ennaranja.com/agile/los-cuatro-valores-del-agile-manifesto/
+
 Este enlace presenta un resumen de los valores principales del manifiesto ágil
 
+***
+
+
 https://rockcontent.com/es/blog/metodo-kanban/
+
 El enlace anterior presenta la técnica kanban, presente en el manual
+
